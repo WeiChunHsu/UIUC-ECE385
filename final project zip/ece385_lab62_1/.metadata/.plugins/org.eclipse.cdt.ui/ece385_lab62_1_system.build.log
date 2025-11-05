@@ -1,0 +1,6 @@
+04:24:16 **** Incremental Build of configuration Debug for project ece385_lab62_1_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+04:24:16 Build Finished (took 200ms)
+
